@@ -28,4 +28,8 @@
 
     - name: include role
       ansible.builtin.include_role:
+        name: alvistack.opensearch
+
+    - name: include role
+      ansible.builtin.include_role:
         name: alvistack.bitbucket

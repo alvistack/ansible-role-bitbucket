@@ -31,3 +31,7 @@ roles:
   - name: alvistack.openjdk
     src: https://github.com/alvistack/ansible-role-openjdk
     version: develop
+
+  - name: alvistack.opensearch
+    src: https://github.com/alvistack/ansible-role-opensearch
+    version: develop
